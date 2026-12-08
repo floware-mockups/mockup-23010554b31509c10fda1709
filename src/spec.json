@@ -1,0 +1,279 @@
+{
+  "title": "Prenotazione sale riunioni",
+  "description": "Gestione delle prenotazioni delle sale comunali con agenda settimanale, disponibilità e richieste in attesa.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "agenda-settimanale",
+      "title": "Agenda settimanale",
+      "description": "Vista delle prenotazioni e delle richieste per le sale riunioni.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "8"
+        },
+        {
+          "label": "Richieste in attesa",
+          "value": "2"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Partecipanti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "15/06/2026",
+          "09:00–10:30",
+          "Lumo",
+          "Ufficio Nubi",
+          "8",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "11:00–12:00",
+          "Vela",
+          "Gruppo Rugiada",
+          "5",
+          "Confermata"
+        ],
+        [
+          "16/06/2026",
+          "09:30–11:00",
+          "Nube",
+          "Unità Girasole",
+          "12",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "14:00–15:00",
+          "Lumo",
+          "Ufficio Brina",
+          "6",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "10:00–11:30",
+          "Vela",
+          "Gruppo Timo",
+          "9",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "13:30–14:30",
+          "Nube",
+          "Unità Mirto",
+          "4",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "09:00–10:00",
+          "Lumo",
+          "Ufficio Nubi",
+          "7",
+          "In attesa"
+        ],
+        [
+          "18/06/2026",
+          "11:00–12:30",
+          "Vela",
+          "Gruppo Rugiada",
+          "10",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Partecipanti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-riunioni",
+      "title": "Sale riunioni",
+      "description": "Elenco delle sale e delle dotazioni disponibili per le prenotazioni.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "3"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "36"
+        },
+        {
+          "label": "Sale con videoproiettore",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Piano",
+        "Dotazioni",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Lumo",
+          "12",
+          "1",
+          "Schermo, videoproiettore",
+          "Attiva"
+        ],
+        [
+          "Vela",
+          "10",
+          "2",
+          "Videoproiettore, lavagna",
+          "Attiva"
+        ],
+        [
+          "Nube",
+          "14",
+          "1",
+          "Schermo, lavagna",
+          "Attiva"
+        ],
+        [
+          "Quarzo",
+          "8",
+          "2",
+          "Tavolo modulare",
+          "Manutenzione"
+        ],
+        [
+          "Brina",
+          "6",
+          "1",
+          "Lavagna",
+          "Attiva"
+        ],
+        [
+          "Mirto",
+          "16",
+          "3",
+          "Schermo, videoproiettore",
+          "Non prenotabile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Piano",
+        "Dotazioni",
+        "Disponibilità"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da valutare o completare.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "2"
+        },
+        {
+          "label": "Approvate questa settimana",
+          "value": "5"
+        },
+        {
+          "label": "Rifiutate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Motivo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Unità Girasole",
+          "Nube",
+          "16/06/2026",
+          "09:30–11:00",
+          "Riunione operativa",
+          "In attesa"
+        ],
+        [
+          "Ufficio Nubi",
+          "Lumo",
+          "18/06/2026",
+          "09:00–10:00",
+          "Pianificazione attività",
+          "In attesa"
+        ],
+        [
+          "Gruppo Rugiada",
+          "Vela",
+          "15/06/2026",
+          "11:00–12:00",
+          "Coordinamento interno",
+          "Approvata"
+        ],
+        [
+          "Ufficio Brina",
+          "Lumo",
+          "16/06/2026",
+          "14:00–15:00",
+          "Incontro di progetto",
+          "Approvata"
+        ],
+        [
+          "Gruppo Timo",
+          "Vela",
+          "17/06/2026",
+          "10:00–11:30",
+          "Confronto operativo",
+          "Approvata"
+        ],
+        [
+          "Unità Mirto",
+          "Nube",
+          "17/06/2026",
+          "13:30–14:30",
+          "Riunione di servizio",
+          "Approvata"
+        ],
+        [
+          "Ufficio Quarzo",
+          "Lumo",
+          "19/06/2026",
+          "15:00–16:00",
+          "Verifica attività",
+          "Rifiutata"
+        ]
+      ],
+      "form": [
+        "Richiedente",
+        "Sala",
+        "Data",
+        "Ora",
+        "Motivo",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
